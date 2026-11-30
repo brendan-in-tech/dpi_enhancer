@@ -4,6 +4,10 @@
 
 Choose an image or take one with your camera, pick a target size and a look, and save the result as a JPEG.
 
+<p align="center"><img src="docs/screenshot.png" width="420" alt="DPI Enhancer with the Clarity look at 300 DPI applied to a small cartoon frog icon"></p>
+
+<p align="center"><sub>A 160-pixel image after Clarity at 300 DPI. The looks change color as well as sharpness.</sub></p>
+
 ```bash
 git clone https://github.com/brendan-in-tech/dpi_enhancer.git
 cd dpi_enhancer
