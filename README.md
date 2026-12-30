@@ -8,6 +8,10 @@ Choose an image or take one with your camera, pick a target size and a look, and
 
 <p align="center"><sub>A 160-pixel image after Clarity at 300 DPI. The looks change color as well as sharpness.</sub></p>
 
+## Quick start
+
+You need Node 18 or newer.
+
 ```bash
 git clone https://github.com/brendan-in-tech/dpi_enhancer.git
 cd dpi_enhancer
@@ -28,7 +32,7 @@ Open <http://localhost:5173>.
 
 Each look is a fixed mix of brightness, contrast, sharpening, deblurring and noise reduction.
 
-## Good to know
+## Known limits
 
 - **It scales pixels.** The picture is enlarged by the chosen DPI divided by 72, so 300 makes each side about 4.2 times longer. The file's DPI tag is not changed.
 - **"AI Enhance" is not AI.** It is the strongest preset of the same filters.
